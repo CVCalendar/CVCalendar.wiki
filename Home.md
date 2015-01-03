@@ -1,0 +1,1 @@
+For basic information take a look at **Readme** document. 
