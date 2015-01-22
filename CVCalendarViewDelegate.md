@@ -9,3 +9,4 @@ didSelectDayView: | CVCalendarDayView | Void | Notifies the delegate when a spec
 presentedDateUpdated: | CVDate | Void | Notifies the delegate when the presented date is updated so you can update _CurrentMonth_ label.
 dotMarker:shouldShowOnDayView | CVCalendarDayView | Bool | Determines whether a specific day view should be marked with dot marker or not. 
 dotMarker:colorOnDayView | CVCalendarDayView | UIColor | Determines a color for dot marker for a specific day view. 
+dotMarker:shouldMoveOnHighlightingOnDayView | CVCalendarDayView | Bool | Determines if a dotMarker should move on its Day View highlighting. 
