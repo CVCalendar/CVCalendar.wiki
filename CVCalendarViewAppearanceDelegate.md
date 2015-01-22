@@ -40,3 +40,10 @@ dayLabelWeekdayHighlightedBackgroundColor | Void | UIColor | Defines color for d
 dayLabelWeekdayHighlightedBackgroundAlpha | Void | UIColor | Defines alpha for day view's CircleView. 
 dayLabelPresentWeekdayHighlightedBackgroundColor | Void | UIColor | Defines color for **current** day view's CircleView. 
 dayLabelPresentWeekdayHighlightedBackgroundAlpha | Void | UIColor | Defines alpha for **current** day view's CircleView. 
+
+Dot marker coloring and movement distance. 
+
+Method | Parameters | Return Value | Specification
+-------|------------|--------------|--------------
+dotMarkerColor | Void | UIColor | Defines color for dot marker. 
+dotMarkerOffset | Void | CGFloat | Defines distance from center on its Day View highlighting. 
