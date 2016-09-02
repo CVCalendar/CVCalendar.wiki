@@ -47,3 +47,9 @@ Method | Parameters | Return Value | Specification
 -------|------------|--------------|--------------
 dotMarkerColor | Void | UIColor | Defines color for dot marker. 
 dotMarkerOffset | Void | CGFloat | Defines distance from center on its Day View highlighting. 
+
+Top marker coloring.
+
+Method | Parameters | Return Value | Specification
+-------|------------|--------------|--------------
+topMarkerColor | Void | UIColor | Defines color for top marker. 
